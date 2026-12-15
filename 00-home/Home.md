@@ -21,6 +21,7 @@ Vault operativo per trasformare Simon Style Milano e il nuovo brand in un'aziend
 - [[09-paesi-lingue/Paesi e lingue]]
 - [[10-monitoraggio-quotidiano/Monitoraggio quotidiano]]
 - [[11-template/Template report quotidiano]]
+- [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]]
 - [[00-home/indice-documenti-da-caricare-github]]
 
 ## Regola d'oro

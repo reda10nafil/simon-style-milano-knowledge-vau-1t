@@ -1,0 +1,27 @@
+# SEO, Google Merchant e AI search — Inizia qui
+
+Aggiornato: 2026-12-15
+
+**Priorità:** P1 — domanda cercabile e schede prodotto
+
+**Ruolo:** Search Console, GA4/GTM, Merchant Center, feed prodotti, dati strutturati, pagine categoria/prodotto, contenuti guida e visibilità in risposte AI.
+
+**Verdetto per Simon Style / Nuovo Brand:** Fondamentale per e-commerce internazionale: Instagram crea desiderio, Google intercetta chi cerca prodotto, prezzo, città e alternative.
+
+## Ordine di lettura in questa cartella
+
+1. [[12-piattaforme-e-strumenti/16-seo-merchant-ai-search/01-configurazione]]
+2. [[12-piattaforme-e-strumenti/16-seo-merchant-ai-search/02-crescita-e-ottimizzazione]]
+3. [[12-piattaforme-e-strumenti/16-seo-merchant-ai-search/03-checklist-metriche-errori]]
+
+## Integrazioni
+
+ERP → e-commerce → feed Merchant/Pinterest/Meta/TikTok; GA4/Search Console → dashboard e report quotidiano.
+
+## Fonti da ricontrollare prima dell’attivazione
+
+- https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google
+- https://developers.google.com/search/docs/appearance/structured-data/merchant-listing
+- https://developers.google.com/search/docs/appearance/structured-data/organization
+
+Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]

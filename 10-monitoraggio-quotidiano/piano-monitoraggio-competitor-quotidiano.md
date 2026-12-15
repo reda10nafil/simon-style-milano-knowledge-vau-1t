@@ -61,3 +61,13 @@ Ogni ricerca quotidiana deve includere anche:
 - Automazioni e ottimizzazione sito per diventare specializzati e-commerce: cosa fare, cosa evitare, test 24 ore e metriche.
 
 Output quotidiano: report datato in `10-monitoraggio-quotidiano/`, aggiornamento note collegate del vault Obsidian, caricamento GitHub e riepilogo a Red. Non inventare vendite/conversioni altrui: usare fatti, proxy citati e ipotesi separate.
+
+## Aggiornamento 15 dicembre 2026 — piattaforme e strumenti separati per cartelle
+
+Red ha chiesto di includere qualsiasi piattaforma utile, inclusi YouTube, Reddit, Trustpilot/recensioni e altri canali, spiegando configurazione, ottimizzazione, crescita, cose da seguire ed errori da evitare. Ogni piattaforma/strumento deve stare in una cartella separata con ordine di lettura chiaro.
+
+È stata creata la sezione `12-piattaforme-e-strumenti/` con mappa di lettura, architettura, confronto strumenti, roadmap 30-60-90 giorni e cartelle separate per Postiz, ChatbotX, OpenReply, Chatwoot, YouTube, Pinterest, Reddit, Trustpilot, Google Business Profile, Threads, X, LinkedIn, Telegram, WhatsApp, email/newsletter, SEO/Merchant/AI search, analytics/attribuzione, n8n/Make, altre piattaforme e sicurezza/privacy/backup.
+
+Strumenti indicati da Red: Postiz, ChatbotX, OpenReply; Chatwoot da valutare per evolvere supporto omnicanale. Regola operativa: Postiz pubblica; ChatbotX oppure OpenReply oppure ManyChat gestisce un dato trigger Instagram, mai tutti insieme sullo stesso account/parola chiave; Chatwoot gestisce supporto umano sito/email/ordini/reclami e help center, con routing esplicito rispetto a ChatbotX. ERP resta fonte di verità inventario, CRM fonte di verità contatti/consensi/pipeline.
+
+Il monitoraggio quotidiano deve ruotare anche queste piattaforme/strumenti, aggiornare la cartella specifica quando emergono regole, funzioni, competitor, test o metriche nuove e mantenere link Obsidian nel grafo.

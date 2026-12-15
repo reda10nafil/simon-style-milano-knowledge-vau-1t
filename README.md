@@ -10,6 +10,8 @@ Vault Obsidian e repository GitHub per costruire Simon Style Milano e il nuovo b
 - Nuovo brand: più giovanile, pulito, minimal, internazionale.
 - Crescita organica e conversione prima delle ads.
 - ManyChat INFO, WhatsApp, CRM, ERP e inventario devono lavorare come un unico sistema.
+- Strumenti scelti da Red per evoluzione: Postiz per pubblicazione, ChatbotX e OpenReply da valutare senza sovrapporli sullo stesso trigger, Chatwoot per supporto umano/help center.
+- Piattaforme aggiuntive organizzate in cartelle separate: YouTube, Pinterest, Reddit, Trustpilot, Google Business/recensioni, Threads, X, LinkedIn, Telegram, WhatsApp, email, SEO/Merchant/AI search, analytics, n8n/Make, sicurezza/privacy/backup.
 
 ## Mappa del vault
 
@@ -25,6 +27,7 @@ Vault Obsidian e repository GitHub per costruire Simon Style Milano e il nuovo b
 - [[09-paesi-lingue/Paesi e lingue]]
 - [[10-monitoraggio-quotidiano/Monitoraggio quotidiano]]
 - [[11-template/Template report quotidiano]]
+- [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]]
 
 ## Regola quotidiana
 
