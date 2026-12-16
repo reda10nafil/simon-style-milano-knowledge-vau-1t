@@ -15,3 +15,9 @@ Follower delta, views pubbliche, commenti prezzo/taglia/ordine, condivisioni/sal
 Quale hook ferma? Quale serie crea ritorno? Come trasformano views in conversazioni? Come mostrano prezzo/fiducia? Come gestiscono pezzi unici/stock? Quale paese/lingua stanno conquistando? Cosa copiare in 24 ore?
 
 Ultimo report: [[10-monitoraggio-quotidiano/2026-12-15-monitoraggio-competitor-crescita]]
+
+## Aggiornamento 2026-12-16
+Report: [[10-monitoraggio-quotidiano/2026-12-16-monitoraggio-competitor-crescita]]
+- Yves Salomon layering modulare; Manakas recruiting creator gift+codice; Simonetta Ravizza rimessa a modello; Fendi Echo of Love come benchmark servizio-icona (non imitare nome/claim).
+- Collab co-autoriali > tag; appuntamento fisso settimanale + live/drop numerato per pezzi unici.
+- Revival pelliccia vintage Gen Z: opportunità nuovo brand, rischio greenwashing se claim non provati.

@@ -25,3 +25,6 @@ ERP → e-commerce → feed Merchant/Pinterest/Meta/TikTok; GA4/Search Console �
 - https://developers.google.com/search/docs/appearance/structured-data/organization
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-16
+Dal report [[10-monitoraggio-quotidiano/2026-12-16-monitoraggio-competitor-crescita]]: Google `condition=refurbished` richiede ripristino professionale con garanzia scritta; mai `new` su rigenerato pre-owned, GTIN mai inventato, brand proprio se produci. Nessuno schema speciale AI/llms.txt: feed Merchant + Business Profile + JSON-LD coerente col visibile. Vendita WhatsApp pezzo unico deve aggiornare ERP/feed/sito subito (obiettivo <1h).
