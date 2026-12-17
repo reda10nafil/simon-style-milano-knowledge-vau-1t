@@ -15,3 +15,9 @@ Video nativi senza watermark, laboratorio, trasformazione, cliente reale, città
 
 ## Da evitare
 Copiare file Instagram con watermark, promesse stock falso, live senza moderazione/prezzi chiari, creator fuori target solo per follower.
+
+## Aggiornamento 2026-12-17 — policy decisiva
+Report: [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]]
+- TikTok Shop Italia/UE: pelliccia vera = prodotto non supportato (non elencare/condividere/promuovere/vendere in Shop); pre-owned moda tetto €600/articolo con abilitazione preventiva. Simon Style core €700–€4.000 fuori da Shop.
+- TikTok per Simon Style = organico SEO + LIVE informativa laboratorio/prove, CTA canali propri. Shop/affiliate solo nuovo brand non-fur idoneo, dopo verifica Seller Center.
+- Non aggirare con nomi generici ("cappotto invernale", "eco", "rigenerato") se materiale è pelliccia vera.

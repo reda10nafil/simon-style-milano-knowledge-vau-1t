@@ -21,3 +21,9 @@ Report: [[10-monitoraggio-quotidiano/2026-12-16-monitoraggio-competitor-crescita
 - Yves Salomon layering modulare; Manakas recruiting creator gift+codice; Simonetta Ravizza rimessa a modello; Fendi Echo of Love come benchmark servizio-icona (non imitare nome/claim).
 - Collab co-autoriali > tag; appuntamento fisso settimanale + live/drop numerato per pezzi unici.
 - Revival pelliccia vintage Gen Z: opportunità nuovo brand, rischio greenwashing se claim non provati.
+
+## Aggiornamento 2026-12-17
+Report: [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]]
+- Nuovi: Romagna Furs WhatsApp-first con video reale + Trustpilot proxy; Braschi concierge internazionale/prezzo-ancora; Annabella atelier/autenticità; Pologeorgis SEO materiale + video-consulenza; Maximilian funnel servizi post-vendita; Liska concept store per nuovo brand.
+- Meccanismi: SKIMS rimedio post-flop/obiezioni come format; Zalando casting familiare 3 età per Simon + nuovo brand.
+- Dati propri 30gg al 15/12: views IG+FB 3.334.371 (+98,8%), Reel 95,5%, Facebook metà views, follower netti +2.915. Collo di bottiglia = conversione INFO→WhatsApp, non reach.

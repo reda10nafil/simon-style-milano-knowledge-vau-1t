@@ -24,3 +24,8 @@ Postiz programma; descrizioni e commento fissato portano a sito/WhatsApp con UTM
 - https://support.google.com/youtube/answer/12942217?hl=en-GB
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-17
+Report: [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]]
+- YouTube Shopping store proprio: possibile con Partner Program espanso (500 iscritti + requisiti), prodotti revisionati Merchant Center, approvazione singolo capo non garantita. Affiliate YouTube: Italia non nell'elenco ufficiale consultato.
+- Strategia: Shorts SEO controlli qualità/prove taglia + video guide evergreen + LIVE Q&A; codice sorgente YT, giudizio 24h e 7–28 giorni.

@@ -25,3 +25,8 @@ E-commerce/CRM → invito Trustpilot; recensioni e temi → Chatwoot/CRM/vault. 
 - https://corporate.trustpilot.com/legal/for-businesses/guidelines-for-businesses/jun-2026
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-17
+Report: [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]]
+- Regole ufficiali: niente incentivi, selezione soli contenti, pre-screening, richiesta 5 stelle, pressione a modificare/cancellare. Invito neutro a tutti gli eleggibili dopo consegna/ritiro; Chatwoot supporto separato, mai filtro recensioni.
+- Romagna Furs proxy: Trustpilot 4,6/5 snippet con acquisti WhatsApp assistiti. Google Business prima per locale, Trustpilot per e-commerce/internazionale.
