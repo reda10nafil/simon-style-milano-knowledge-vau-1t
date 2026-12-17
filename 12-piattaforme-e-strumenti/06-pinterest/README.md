@@ -27,3 +27,6 @@ Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[1
 
 ## Aggiornamento 2026-12-16
 Dal report [[10-monitoraggio-quotidiano/2026-12-16-monitoraggio-competitor-crescita]]: catalogo richiede account business, sito rivendicato, tag, policy spedizione/resi; immagini catalogo almeno 1000×1500; Rich Pins da Schema.org; Idea Pins formato separato ritirato, usare video Pin verticali. Rischio: pre-owned non consentiti come product Pin organici secondo merchant guidelines (eccezione Shopping Ads con etichetta pre-owned): separare nuovi laboratorio da rigenerati, test piccolo, verificare Catalogues nell'account Italia.
+
+## Aggiornamento 2026-12-17 (pomeriggio)
+Conferma da Merchant Guidelines ufficiali: pre-owned esclusi dai Product Pin organici (solo Shopping Ads), resale/consignment solo Ads, prezzo/stock aggiornati entro 7 giorni, policy resi chiara. Rigenerati = Pin editoriali; nuovi laboratorio = catalogo. Fonte: https://policy.pinterest.com/en/merchant-guidelines

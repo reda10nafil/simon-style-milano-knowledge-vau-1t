@@ -24,3 +24,6 @@ Libreria asset → Postiz → Instagram/TikTok/YouTube/Pinterest/Threads/LinkedI
 - https://docs.postiz.com/general/platforms/overview
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-17 (pomeriggio)
+Dal report [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]] appendice pomeridiana: Postiz documenta per Instagram Trial Reel (`is_trial_reel`, graduazione `MANUAL`/`SS_PERFORMANCE`) e collaboratori (accettazione in app). Preferire graduazione manuale finché non c'è soglia Simon validata; verificare trigger INFO su Trial di prova. Fonte: https://postiz.com/claude-code/instagram

@@ -28,3 +28,6 @@ Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[1
 
 ## Aggiornamento 2026-12-16
 Dal report [[10-monitoraggio-quotidiano/2026-12-16-monitoraggio-competitor-crescita]]: Google `condition=refurbished` richiede ripristino professionale con garanzia scritta; mai `new` su rigenerato pre-owned, GTIN mai inventato, brand proprio se produci. Nessuno schema speciale AI/llms.txt: feed Merchant + Business Profile + JSON-LD coerente col visibile. Vendita WhatsApp pezzo unico deve aggiornare ERP/feed/sito subito (obiettivo <1h).
+
+## Aggiornamento 2026-12-17 (pomeriggio)
+Merchant: `availability` obbligatoria e coerente feed/pagina/checkout/schema; prezzo visibile anche out of stock; condizione onesta per rigenerato. Scheda pezzo unico: SKU stabile, disponibilità da ERP a riserva/vendita WhatsApp, policy spedizione/resi unica. Fonte: https://support.google.com/merchants/answer/188494?hl=en-GB&vid=1-635769720533962907-4029587803

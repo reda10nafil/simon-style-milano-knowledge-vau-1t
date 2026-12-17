@@ -23,3 +23,6 @@ Instagram/TikTok/WhatsApp/webchat → ChatbotX → webhook/n8n → CRM → ERP/i
 - https://github.com/ChatbotXIO/ChatbotX
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-17 sera (controllo serale)
+Documentazione ufficiale: like automatico ai commenti solo con collegamento via Pagina Facebook, non con login diretto Instagram; keyword exact/contains, una risposta per utente/post, ritardo random, nascondere commenti con telefono/link, metriche funnel e recupero commenti mancati 7 giorni solo per singolo post. Da confrontare con OpenReply (via scelta da Red, niente ManyChat) su follow gate, like e recupero mancati prima dell'attivazione di un solo motore INFO. Fonte: https://chatbotx.io/docs/tools/instagram-comment-automation · [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]]

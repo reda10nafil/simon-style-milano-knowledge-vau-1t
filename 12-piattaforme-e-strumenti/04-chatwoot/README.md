@@ -25,3 +25,6 @@ Sito/email/WhatsApp/social → Chatwoot → webhook/API/n8n → CRM/ERP/ordini. 
 - https://www.chatwoot.com/features/automations
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-17 (pomeriggio)
+WhatsApp in Chatwoot: solo quick setup Meta (Cloud API) mantiene coexistence con app WhatsApp Business sul telefono; template approvati per fuori finestra 24h; campagne/chiamate su piani superiori. Scegliere la via prima del collegamento. Fonte: https://www.chatwoot.com/hc/user-guide/en/categories/whatsapp

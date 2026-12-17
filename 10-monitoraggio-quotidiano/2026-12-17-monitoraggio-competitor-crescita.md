@@ -147,3 +147,82 @@ Italia core; Spagna/USA/Francia segnali noti; Monaco test internazionale appena 
 Piano: 1) conteggio funnel Monaco e ricontatto lead caldi con video capo; 2) Reel recap Monaco + INFO; 3) Trial EN hook nuovo; 4) 5 Storie con pezzo rimasto e appuntamenti; 5) promessa "video reale" in bio/caption/DM ManyChat; 6) verifica Google Business + QR recensioni + template neutro, rivendicazione Trustpilot; 7) scheda prototipo pezzo unico; 8) Short/TikTok SEO controlli qualità con codici sorgente; 9) verifica in app Trial/link/canale/Live e indicizzazione Google.
 Evitare: TikTok Shop/affiliate/product bag su pelliccia vera, nomi generici per aggirare policy, claim eco/sostenibile assoluti, incentivi o selezione recensioni, due motori INFO, Trial duplicato, geotag falsi, prezzo/disponibilità non da ERP, annuncio evento senza volto, giudicare solo views.
 Fonti: account Instagram collegato letto 17/12/2026 (periodo al 15/12); link nelle sezioni; contesto Red/memoria progetto. Limiti: follower Braschi snapshot crawler; Trustpilot Romagna snippet; Maximilian servizi da riverificare; Trial/collab/link/Live Meta e SEO social Search Console da verificare in app/account Italia; commissioni/soglie TikTok Italia fonti secondarie; approvazione YouTube Shopping/Merchant per singolo capo non garantita; conversioni competitor non visibili e non inventate.
+
+---
+
+## Appendice pomeridiana — 17 dicembre 2026, circa 15:04 Europe/Rome
+
+Controllo incrementale in rotazione (Postiz, OpenReply, Chatwoot/WhatsApp, Pinterest, SEO/Merchant) + shop competitor diretti non coperti stamattina. Solo novità/verifiche utili rispetto al report del mattino; nessuna vendita/conversione competitor inventata.
+
+### 1. Postiz: Trial Reel e collaboratori supportati — scioglie il dubbio del mattino
+**Fatto (documentazione Postiz, pagina letta oggi):** Postiz espone per Instagram `is_trial_reel`, `graduation_strategy` (`MANUAL` o `SS_PERFORMANCE`) e `collaborators` (username; il collaboratore deve comunque accettare l'invito in Instagram), oltre a post/Storie programmati e cross-post Instagram+Facebook con impostazioni per piattaforma. La stessa pagina raccomanda un umano nel loop.
+**Operativo:** il piano "Trial EN + collab Simon/nuovo brand" è pianificabile da Postiz senza passare dall'app per ogni pubblicazione; resta da verificare sul campo, con un Trial di prova, che trigger INFO e insight Trial si comportino come da app. Preferire graduazione `MANUAL` finché non c'è una soglia Simon Style validata (ipotesi: l'automatica promuove su performance generica, non su commenti qualificati/WhatsApp).
+Fonte: https://postiz.com/claude-code/instagram
+
+### 2. OpenReply: follow gate reale, ma "fail open"
+**Fatto (README upstream e guide tecniche lette oggi):** OpenReply (open source MIT, self-hosted, API ufficiale Instagram) fa commento→private reply (una sola, entro 7 giorni), poi solo dopo tap/risposta dell'utente si apre la finestra 24h e si può leggere `is_user_follow_business` per il follow gate; supporta fino a due link tracciati con statistiche click, personalizzazione `{username}`, keyword multiple per post. Limite citato: circa 750 private reply/ora/account con coda.
+**Attenzione operativa:** il gate upstream è "fail open": se Instagram non restituisce lo stato follow, il link viene inviato comunque. Per l'obiettivo follower di Red questo è un compromesso da decidere prima dell'installazione (accettare fail-open per non bloccare clienti veri, oppure patch/altro motore). Resta la regola: un solo motore per trigger INFO; OpenReply non va acceso sullo stesso account/parola chiave di ManyChat/ChatbotX. Nota: la regola definitiva di Red per i commenti pubblici resta il testo esatto WhatsApp in bio senza richiesta follow; il follow gate riguarda solo l'automazione DM da valutare.
+Fonti: https://raw.githubusercontent.com/diwennee/openreply/main/README.md · https://builditlikerahul.com/guides/instagram-comment-dm-flow/
+
+### 3. Pinterest: conferma policy pre-owned e freschezza catalogo
+**Fatto (Merchant Guidelines ufficiali, lette oggi):** i prodotti pre-owned non sono ammessi come Product Pin organici; possono stare solo nelle Shopping Ads rispettando regole/categorie. I marketplace resale/consignment sono idonei solo per distribuzione Ads. Pinterest richiede prezzo e stock aggiornati entro 7 giorni (sync feed quotidiano o scraping meta-tag) e policy resi chiara e facile da trovare.
+**Operativo:** coerente con la nota del 16/12: su Pinterest separare capi nuovi di laboratorio (catalogo/Product Pin) da rigenerati/pre-owned (Pin editoriali/idee outfit verso scheda, niente Product Pin organico; Ads solo se Red approva spesa). Per pezzi unici il sync stock deve essere rapido: un Pin con capo già venduto via WhatsApp è un danno di fiducia, non solo un errore feed.
+Fonti: https://policy.pinterest.com/en/merchant-guidelines · https://help.pinterest.com/en-gb/business/article/before-you-get-started-with-catalogs
+
+### 4. SEO/Merchant: condizione, disponibilità e coerenza feed-pagina
+**Fatto (specifica Google Merchant Center):** `availability` è obbligatoria e deve coincidere tra feed, landing page, checkout e dati strutturati; se out of stock il prezzo resta visibile in pagina. `condition` va dichiarato per usato/rigenerato (coerente con la regola del 16/12: mai `new` su rigenerato, GTIN mai inventato). Fonti secondarie aggiornate segnalano policy spedizione/resi a livello Organization accettate da Google (resi dal 2024, spedizione dal 2025) e markup Product nell'HTML iniziale per crawl più affidabili su prezzo/disponibilità che cambiano in fretta.
+**Operativo per pezzo unico:** scheda con SKU stabile, `itemCondition` onesto, disponibilità aggiornata da ERP appena il capo è riservato/venduto su WhatsApp, policy spedizione/resi unica e visibile. È la stessa infrastruttura che serve a Pinterest e Meta catalogo: un feed pulito, tre superfici.
+Fonte: https://support.google.com/merchants/answer/188494?hl=en-GB&vid=1-635769720533962907-4029587803
+
+### 5. Chatwoot/WhatsApp: coexistence e template, da decidere prima
+**Fatto (guida ufficiale Chatwoot WhatsApp, letta oggi):** tre vie di collegamento con conseguenze diverse — quick setup Meta (Cloud API) consente di continuare a usare l'app WhatsApp Business sul telefono (coexistence), setup manuale Cloud API e Twilio no. Template approvati Meta servono per iniziare conversazioni o rispondere dopo la finestra 24h; campagne broadcast e chiamate WhatsApp richiedono piani superiori (cloud) o edizione a pagamento (self-hosted).
+**Operativo:** se Chatwoot entra, la scelta coexistence va fatta all'inizio per non perdere l'uso quotidiano del numero dal telefono; Chatwoot resta supporto umano sito/email/ordini/reclami, non secondo motore INFO. Nessun acquisto/iscrizione effettuato in questo controllo.
+Fonte: https://www.chatwoot.com/hc/user-guide/en/categories/whatsapp
+
+### 6. Shop competitor diretti osservati oggi (prezzi esposti = proxy, non vendite)
+- **Oneminutes_shop (Italia):** collezione visone con 285 risultati; giacche visone esposte circa €250–€900, diversi sconti forti da listini €1.700–€3.500 (es. €3.500→€900, €2.200→€750). Lettura: fascia prezzo bassa/scontata e catalogo enorme da outlet; Simon Style (€700–€4.000, laboratorio, pezzo unico verificato) non deve inseguire questa guerra di sconto — deve rendere visibile perché costa di più (video reale, controllo laboratorio, garanzia, reso). Fonte: https://oneminutes.it/en/collections/pellicce-in-visone
+- **GiovFurs:** capo visone artigianale esposto a €600,00 tasse incluse, ma scheda povera (descrizione generica, "spedizioni/resi: contattaci" senza tempi/costi chiari). Lettura: anche chi vende online lascia vuoti su spedizione/reso/taglie; una scheda Simon completa (misure, condizione, difetti macro, spedizione assicurata, reso, video WhatsApp) è un vantaggio concreto e copiabile subito. Fonte: https://giovfurs.com/products/visone-demi-buff?_pos=1&_sid=dc659df01&_ss=r
+- **Wise Boutique:** visoni esposti circa €1.530–€3.890 con varianti taglia e disponibilità per taglia, spedizione worldwide e reso 14 giorni dichiarati in scheda. Lettura: benchmark di scheda "nuovo con taglie" nella stessa fascia alta Simon; per il pezzo unico Simon la risposta non è la taglia multipla ma quantità 1 dichiarata + misure reali + riserva temporanea CRM. Fonte esempio: https://www.wiseboutique.com/it-row/products/pelliccia-in-visone-biscotto
+
+### 7. Cosa fare entro domani (solo delta pomeridiano)
+1. Trial Reel EN di prova programmato via Postiz con graduazione MANUAL + verifica trigger INFO/insight (se Postiz già attivo; altrimenti resta test in app e Postiz entra in roadmap con questa conferma).
+2. Decisione scritta su OpenReply: fail-open accettato sì/no prima di qualsiasi installazione; nessun secondo motore sullo stesso trigger.
+3. Scheda prototipo pezzo unico con campi Merchant/Pinterest già pronti: SKU, condizione onesta, misure, disponibilità da ERP, spedizione/resi chiari, video WhatsApp.
+4. Pinterest: solo nuovi laboratorio nel catalogo futuro; rigenerati come Pin editoriali.
+Evitare: sconti outlet tipo Oneminutes senza prova di margine, schede generiche tipo GiovFurs, Product Pin organici su pre-owned, Chatwoot collegato a WhatsApp senza scelta coexistence.
+Limiti: prezzi competitor = prezzi esposti letti oggi, non vendite; funzioni Postiz/OpenReply/Chatwoot da verificare sull'account reale prima dell'attivazione; nessuna iscrizione/acquisto effettuato.
+
+---
+
+## Appendice serale — 17 dicembre 2026, circa 21:00 Europe/Rome
+
+Rotazione diversa dal pomeriggio: ChatbotX (documentazione ufficiale), policy catalogo Google/Meta su pelliccia, funnel internazionale boutique (Dell'Oglio/Yves Salomon, Coveti, Bertoletti) e dazi checkout. Solo delta rispetto a mattino/pomeriggio; prezzi esposti = proxy, nessuna vendita/conversione inventata. Nota di contesto aggiornata da Red in serata: OpenReply è la via scelta per comment-to-DM/follow gate, ManyChat non verrà collegato.
+
+### 1. ChatbotX: il like ai commenti dipende dal tipo di collegamento
+**Fatto (documentazione ufficiale ChatbotX, letta stasera, aggiornata 01/10/2026):** con collegamento "Instagram Login with Facebook" (account IG collegato alla Pagina Facebook) ChatbotX supporta risposta pubblica, private reply, nascondere commenti **e like automatico ai commenti**; con login diretto Instagram il like automatico non è supportato. Altre funzioni verificate: keyword exact/contains con esclusioni, una sola risposta per utente/post, ritardo anche random 3–60 minuti, nascondere commenti con numero di telefono/link, metriche funnel (risposte, inviati, consegnati, visti, click, falliti, mancati) e "process missed comments" ultimi 7 giorni solo per automazione su singolo post specifico.
+**Operativo:** è il confronto diretto con OpenReply scelto da Red: se il like ai complimenti/richieste resta un requisito, ChatbotX via Pagina Facebook lo copre da documentazione, OpenReply va verificato su questo punto prima di decidere che basta. In ogni caso un solo motore per trigger INFO; il recupero commenti mancati 7 giorni è utile solo con automazioni per-post (drop/eventi), non come rete generale. Nascondere i commenti con numero di telefono è una protezione privacy da attivare in qualsiasi motore.
+Fonte: https://chatbotx.io/docs/tools/instagram-comment-automation · nota aggiornata: [[12-piattaforme-e-strumenti/02-chatbotx/README]]
+
+### 2. Google Shopping: nessun divieto generale pelliccia trovato; Meta catalogo da verificare in pannello
+**Fatto (policy ufficiale Google Merchant, letta stasera):** vietati contenuti che promuovono crudeltà animale e commercio di specie minacciate/estinte (esempi: avorio, pelle di tigre); nessun divieto generale su pelliccia vera di specie non protette trovato nella policy. Resta responsabilità del venditore la conformità alle leggi locali per paese.
+**Meta (limite dichiarato):** le fonti secondarie lette stasera divergono sul catalogo/Shops per pelliccia vera (divieto certo per specie protette; interpretazioni più larghe non confermate da pagina ufficiale raggiungibile in questo controllo). Non caricare un catalogo pellicce in Commerce Manager finché l'account pubblicitario in euro non è chiarito e la policy non è verificata in Account Quality con un prodotto di prova documentato per specie/origine. TikTok Shop resta invece divieto esplicito (mattino).
+**Operativo:** corsia catalogo più pulita oggi = Google Merchant (con condizione onesta e specie documentata) + sito proprio; Meta catalogo solo dopo verifica pannello; mai nomi generici per aggirare policy.
+Fonte Google: https://support.google.com/merchants/answer/6149990
+
+### 3. Funnel internazionale boutique: soglie spedizione, rate, dazi chiari
+- **Dell'Oglio (Sicilia, Yves Salomon esposto €4.290):** spedizione Italia €12, gratis sopra €300, express €25; UE €20 gratis sopra €750; UK €40; USA/altri €50 gratis sopra €1.000; reso 14 giorni con costo reso dichiarato (€12 IT / €25 UE / €40 UK); pagamento carta/PayPal/bonifico/Klarna 3 rate senza interessi; FAQ autenticità e prova in boutique su appuntamento in scheda. Lettura: nella fascia Simon le soglie "gratis sopra €X" sono già sotto il prezzo di un capo, quindi la promessa effettiva è spedizione inclusa quasi sempre: Simon può dirlo in chiaro in scheda invece di farlo scoprire al checkout. Le 3 rate sono un argomento di conversione da valutare col provider pagamenti (costi/condizioni da verificare, nessun accordo inventato).
+- **Coveti (marketplace luxury):** spedizione DHL worldwide tariffa unica $45, reso 14 giorni con ritiro corriere, ma **DDU**: dazi a carico del cliente alla consegna, dichiarato in scheda. Lettura: anche i grandi lasciano i dazi fuori, ma lo dichiarano prima; per Simon la scelta DDP (dazi inclusi al checkout) vs DDU va decisa per paese e scritta in scheda, mai sorpresa alla consegna su capi €700–€4.000.
+- **Bertoletti Pelliccerie:** visone+cashmere esposto €1.600, descrizione di una riga, nessun dettaglio spedizione/reso/misure nella scheda letta. Conferma pomeridiana: scheda completa Simon = vantaggio immediato.
+Fonti: https://doboutique.com/zh/products/long-toscana-sheepskin-vest-26wyg61225-tosx-b3232 · https://coveti.com/product/long-haired-mink-fur-jacket-in-brown/ · https://www.bertolettipelliccerie.it/prodotto/visone-copia-2/
+
+### 4. Checkout internazionale: HS code e origine per capo, prima del sito
+**Fatto/proxy (guide secondarie aggiornate dic 2026, da riverificare su help ufficiale Shopify prima di budget/attivazione):** per raccogliere dazi/tasse al checkout servono codice HS e paese di origine su ogni prodotto, corriere con etichette DDP e fee sul calcolo dazi (stime 0,5–0,85% secondo fonte/piano: fonti in conflitto sui requisiti di piano, non usare come preventivo). Managed Markets/Global-e non risulta disponibile per merchant con sede in Italia nelle fonti lette.
+**Operativo indipendente dalla piattaforma:** la scheda pezzo unico deve nascere già con specie/materiale, codice HS, paese di origine/lavorazione, peso e misure imballo: sono gli stessi dati che servono a Merchant, dogana e spedizione assicurata. Decidere per paese: UE = IVA/OSS con commercialista; UK/USA/Golfo = DDP o DDU dichiarato.
+Fonti secondarie: https://oira.app/guides/shopify-multi-currency · https://ecomtoro.com/blog/shopify-duties-import-taxes-checkout
+
+### 5. Azioni per domani (delta serale)
+1. Confronto scritto OpenReply vs ChatbotX su 3 requisiti di Red: follow gate (fail-open), like ai commenti, recupero commenti mancati; poi un solo motore INFO, niente ManyChat.
+2. Scheda prototipo con campi internazionali: HS, origine, peso/misure, spedizione inclusa sopra soglia, reso con costo dichiarato, DDP/DDU per paese, rate se provider le consente.
+3. Nessun catalogo Meta pellicce finché account euro + policy in Account Quality non sono verificati; Google Merchant resta corsia catalogo da preparare.
+Evitare: dazi a sorpresa, schede di una riga, cataloghi caricati per prova su account non chiarito, due motori sullo stesso trigger.
+Limiti: policy Meta catalogo non confermata da fonte ufficiale stasera; fee/requisiti Shopify da fonti secondarie in conflitto; prezzi competitor esposti, non vendite; nessuna iscrizione/acquisto effettuato.

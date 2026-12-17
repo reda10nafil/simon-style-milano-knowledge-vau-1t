@@ -23,3 +23,6 @@ Instagram → OpenReply → link tracciato/WhatsApp/sito → CRM. Se ChatbotX di
 - https://github.com/diwenne/openreply
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-17 (pomeriggio)
+Dal report [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]] appendice pomeridiana: follow gate reale via `is_user_follow_business` dopo tap/risposta (finestra 24h; private reply una sola entro 7 giorni), ma upstream "fail open" se lo stato follow non torna: decidere prima dell'installazione. Un solo motore per trigger INFO. Fonte: https://raw.githubusercontent.com/diwennee/openreply/main/README.md
