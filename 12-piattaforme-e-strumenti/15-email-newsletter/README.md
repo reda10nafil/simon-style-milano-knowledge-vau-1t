@@ -23,3 +23,6 @@ E-commerce/CRM → provider email; eventi acquisto/consenso sincronizzati; Chatw
 - Verificare documentazione ufficiale, regole, prezzi e limiti al momento dell’attivazione.
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-18
+- Email lusso: 2 invii/mese editoriali, anteprima privata, segmenti lingua/paese/materiale/taglia, consenso esplicito, SPF/DKIM/DMARC prima del lancio. KPI clic scheda/appuntamenti/WhatsApp per 1.000 invii. [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]]

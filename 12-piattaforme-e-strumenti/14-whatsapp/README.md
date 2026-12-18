@@ -24,3 +24,6 @@ ChatbotX/Chatwoot/CRM/ERP devono condividere contatto, consenso, SKU, stato e re
 - https://faq.whatsapp.com/671443411431514
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-18
+- Canali WhatsApp: unidirezionali, notifiche off di default, insight per aggiornamento in beta dal 7/12/2026. Un Canale Simon 2–3 aggiornamenti/settimana, CTA chat separata; Chatwoot resta supporto umano. [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]]

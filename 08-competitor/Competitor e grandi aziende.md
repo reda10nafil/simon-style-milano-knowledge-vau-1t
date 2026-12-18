@@ -28,3 +28,10 @@ Report: [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita
 - Meccanismi: SKIMS rimedio post-flop/obiezioni come format; Zalando casting familiare 3 età per Simon + nuovo brand.
 - Dati propri 30gg al 15/12: views IG+FB 3.334.371 (+98,8%), Reel 95,5%, Facebook metà views, follower netti +2.915. Collo di bottiglia = conversione INFO→WhatsApp, non reach.
 - Pomeriggio 17/12: Oneminutes_shop visone €250–€900 con sconti outlet (285 risultati) — non inseguire; GiovFurs visone €600 scheda povera su spedizioni/resi — vantaggio scheda completa; Wise Boutique visoni €1.530–€3.890 taglie/disponibilità + reso 14gg — benchmark scheda nuovo fascia alta. Prezzi esposti = proxy, non vendite.
+
+## Aggiornamento 2026-12-18
+- Yves Salomon (FR): servizi custodia estiva/su misura nominati, ingresso accessori; proxy Coveti visone $11.620+. Copiare servizi impacchettati, non confronto prezzo. [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]]
+- Manzoni 24/Condorpelli (Milano): fascia €1.590–€2.950, schede specie/origine. Wise Boutique €2.300–€4.170 sold-out per taglia = benchmark e-commerce vicino. Bertoletti schede povere.
+- Spagna: De La Roca sconti barrati da evitare; Ramiro Guardiola tracciabilità Furmark da copiare.
+- Dennis Basso doppio livello couture/faux QVC; J. Mendel prezzi esposti + sold-out visibili; Giuliana Teso vuoto digitale italiano.
+- Trend: fur trim AW26/27, Gen Z vintage fur (RealReal ricerche +4.800% a/a via stampa), Corea fur corto +111%/+144% piattaforme, asta Saga visone +76%.

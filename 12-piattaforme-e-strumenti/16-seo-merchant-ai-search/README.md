@@ -31,3 +31,6 @@ Dal report [[10-monitoraggio-quotidiano/2026-12-16-monitoraggio-competitor-cresc
 
 ## Aggiornamento 2026-12-17 (pomeriggio)
 Merchant: `availability` obbligatoria e coerente feed/pagina/checkout/schema; prezzo visibile anche out of stock; condizione onesta per rigenerato. Scheda pezzo unico: SKU stabile, disponibilità da ERP a riserva/vendita WhatsApp, policy spedizione/resi unica. Fonte: https://support.google.com/merchants/answer/188494?hl=en-GB&vid=1-635769720533962907-4029587803
+
+## Aggiornamento 2026-12-18
+- Google Shopping Ads Italia rimossi temporaneamente dal 16/12/2026; schede gratuite attive: priorità feed Merchant/free listings. Search Console misura AI Overviews/AI Mode e proprietà Instagram. Attributi conversazionali Merchant (Q&A) globali; AI Performance Insights non ancora Italia. Dettagli: [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]]

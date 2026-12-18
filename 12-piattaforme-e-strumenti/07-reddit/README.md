@@ -24,3 +24,6 @@ Ascolto Reddit → vault/FAQ/contenuti. Eventuali link con UTM Reddit; nessuna a
 - https://business.reddithelp.com/s/article/Reddit-Ads-Brand-Safety
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-18
+- Reddit = ascolto obiezioni (manutenzione, vestibilità, prezzi, riparazioni), priorità bassa vendita per pelliccia vera/donne 45–64 IT. Zero post promozionali iniziali; mappa comunità e registro domande. [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]]
