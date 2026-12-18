@@ -23,3 +23,6 @@ GA4/Search Console/social/ChatbotX/OpenReply/Chatwoot/CRM/ERP → dashboard; n8n
 - https://support.google.com/analytics/answer/9267735?hl=en-EN
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-18 (pomeriggio)
+Dal report [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]] appendice pomeridiana: GA4 deduplica acquisti multi-sorgente via transaction ID (11/12), report Generative AI con Search Console collegata (10/12), canale unassigned imported (7/12). Da impostare prima del lancio: transaction ID unico sito+WhatsApp/offline, collegamento Search Console–GA4. Fonte: https://martechpartners.co/blog/ga4-multi-source-event-deduplication-december-2026

@@ -147,3 +147,93 @@ Piano: 1) commenti pubblici gestiti, zero DM oggi; 2) Reel cliente/rimessa a mod
 Evitare: ManyChat (escluso da Red), due motori sullo stesso trigger, DM oltre limite, sconti barrati finti, prezzi/disponibilità senza ERP, AI realistica senza etichetta, Trial Reel per drop a tempo, promesse conversione competitor.
 Fonti principali: Google Ads/Merchant/Search Console/GA4 ufficiali; WhatsApp FAQ; siti ufficiali Yves Salomon, Mytheresa, Farfetch, Fashionphile, 1stDibs; proxy rivenditori Coveti/Mersmann/Wise/Bertoletti/De La Roca/Ramiro Guardiola; stampa settore fur trim, Gen Z vintage fur, Corea; analisi secondarie Instagram/Trial/micro-creator da riverificare in app/pannelli.
 Limiti: nessuna vendita/conversione competitor verificata; prezzi esposti e sold-out sono proxy; dati Instagram propri fermi al 15/12; funzioni Instagram/Canali WhatsApp in rollout da confermare sull'account; Ciolini escluso per fonti insufficienti.
+
+---
+
+## Appendice pomeridiana — 18 dicembre 2026, circa 15:04 Europe/Rome
+
+Controllo incrementale in rotazione diversa dal mattino (Postiz, Chatwoot, Pinterest, Trustpilot, analytics/GA4, shop competitor diretti e top brand). Solo novità/verifiche utili rispetto al report del mattino; prezzi esposti = proxy, nessuna vendita/conversione competitor inventata. Regole Red invariate: ManyChat fuori, OpenReply locale non ancora collegato a Meta, oggi stop DM Instagram per limite 429.
+
+### 1. Postiz: ora ha anche automazioni commenti FB/IG — rischio doppio motore, e cadenza sicurezza alta
+**Fatto (release ufficiali lette oggi):** Postiz v2.26.1 (1–2/12/2026) ha aggiunto "comment automations for Facebook and Instagram", strumenti analytics MCP canale/post e fix Pinterest alt text; poi release di sicurezza ravvicinate v2.26.3 e v2.26.4 (11/12), v2.27.0 e v2.28.0 (17/12) e **v2.30.0 stamattina 18/12**, tutte con invito ad aggiornare subito se self-hosted.
+**Operativo:** (a) Postiz non è più solo pubblicazione: se un giorno si attiva la sua automazione commenti sullo stesso trigger INFO di OpenReply si creano doppie risposte — resta la regola un solo motore per trigger, e per Simon il motore scelto è OpenReply, quindi automazioni commenti Postiz da lasciare spente. (b) Se Postiz verrà self-hostato sul computer di Muse, va messo in conto un aggiornamento di sicurezza quasi settimanale: meglio cloud o finestra manutenzione fissa, mai versione vecchia esposta. (c) Gli analytics MCP canale/post possono alimentare il monitoraggio quotidiano senza letture manuali, da verificare sul campo.
+Fonti: https://forum.hhf.technology/t/gitroomhq-postiz-app-releases/7301 · https://docs.postiz.com/public-api/providers/instagram
+
+### 2. Chatwoot v4.21.0 (17/12): template WhatsApp da automazioni e chat Shopify da tema
+**Fatto (changelog release letto oggi):** Chatwoot v4.21.0 del 17/12/2026 aggiunge invio di template WhatsApp approvati dalle automazioni, installazione della chat storefront dall'editor temi Shopify, ordinamento conversazioni per ultimo messaggio pubblico, risposte salvate personali più ricche, Help Center con versioning e oltre 45 fix di sicurezza (consigliato l'aggiornamento).
+**Operativo:** per il sito Simon (se Shopify) la chat supporto si installa da tema senza codice custom, e i template WhatsApp da automazione coprono follow-up post-vendita fuori finestra 24h (spedizione, reso, custodia) restando supporto, non secondo motore INFO. Resta la scelta coexistence del 17/12: solo quick setup Meta mantiene l'app WhatsApp Business sul telefono.
+Fonti: https://forum.hhf.technology/t/chatwoot-chatwoot-releases/5335 · https://starstruk.ai/repository/chatwoot/chatwoot/release/v4.21.0
+
+### 3. Pinterest: Compare/Wishlist AI in test USA-Canada — il feed pulito diventa visibilità
+**Fatto (fonti secondarie dic 2026, da riverificare):** Pinterest ha lanciato a novembre strumenti AI shopping: Compare (prodotti simili fianco a fianco con prezzo/disponibilità/recensioni, senza slot a pagamento), Wishlist con alert calo prezzo/ritorno stock (test iOS USA/Canada) e Deal Boards. Le guide catalogo dic 2026 confermano: Product Pin con prezzo/disponibilità, sync Shopify ogni 24h, immagine principale almeno 1000×1500.
+**Operativo:** coerente con la regola 17/12 (pre-owned niente Product Pin organico): i capi nuovi di laboratorio nel catalogo futuro devono avere prezzo/stock/recensioni impeccabili perché Compare li mette accanto ai competitor senza pagare; i rigenerati restano Pin editoriali. L'alert "torna disponibile" Pinterest è lo stesso meccanismo "avvisami per taglia/materiale" del template scheda del mattino: va costruito anche sul sito proprio, non solo aspettato dalle piattaforme.
+Fonti: https://logicandlayers.com/pinterest-ai-shopping-tools/ · https://algomuse.io/blog/pinterest-for-ecommerce
+
+### 4. Trustpilot: pagine recensione per prodotto e visibilità AI search
+**Fatto (comunicato Trustpilot):** Product Review Pages dedicate al singolo prodotto (fit/qualità/performance), Location Reviews espanse e AI Search Market Insights per misurare quanto il profilo viene citato nelle risposte AI vs competitor; ricerca citata: Trustpilot sito recensioni più citato in ChatGPT/Perplexity/Google AI Mode/Gemini.
+**Operativo:** per pezzi unici la recensione per prodotto ha poco senso (il capo è venduto), ma ha senso per categorie/servizi: "rimessa a modello", "cappotto visone rigenerato", sede negozio/laboratorio. Le recensioni raccolte bene (invito neutro a tutti, regole 17/12) alimentano anche le risposte AI: è SEO, non solo prova sociale in pagina.
+Fonte: https://corporate.trustpilot.com/press/news/september-2026-release
+
+### 5. Analytics/GA4: deduplica acquisti e report AI — da impostare prima del lancio
+**Fatto (fonti secondarie su note Google dic 2026):** dal 11/12 GA4 deduplica gli acquisti multi-sorgente tramite transaction ID (tag + import/server-to-server non contano più doppio); dal 10/12 report Generative AI in GA4 (impression/clic/CTR AI Overviews e AI Mode per pagina/paese/device, richiede Search Console collegata; dati dal 18/05/2026); dal 7/12 canale "unassigned imported" per eventi offline senza sessione.
+**Operativo:** quando il sito parte, vendite WhatsApp/offline importate in GA4 devono portare lo stesso transaction ID dell'ordine sito, altrimenti le vendite si gonfiano. Collegare Search Console a GA4 subito: il report AI per pagina dice quali schede pezzo unico vengono citate, insieme agli eventi whatsapp_click già pianificati stamattina.
+Fonti: https://martechpartners.co/blog/ga4-multi-source-event-deduplication-december-2026 · https://trackingdesk.com/news/week-50-2026-news-and-releases/
+
+### 6. Shop competitor e top brand osservati oggi (prezzi esposti = proxy)
+- **Oneminutes_shop (IT), pagina "i più venduti drop 2026" letta oggi:** 411 capi in collezione, giacche visone esposte soprattutto €300–€600, marmotta €159–€210; banner: spedizione 24/48h (festività 2–3 giorni lavorativi), reso 14 giorni, **rate Klarna e Heylight**, pagamento alla consegna **sospeso a dicembre**. Lettura: anche l'outlet a basso prezzo usa rate e comunica i limiti festivi in chiaro; Simon (€700–€4.000) ha ancora più ragione di offrire rate trasparenti e cutoff natalizi dichiarati in scheda/Storie, senza inseguire i prezzi outlet. Fonte: https://oneminutes.it/collections/i-piu-venduti-esempio?page=2
+- **Zara Italia:** cappotto misto lana con revers in pelliccia sintetica **rimovibile** €119 "pochi pezzi", cappotti faux fur €79,95–€239. Lettura: il fur trim removibile è ormai formato fast-fashion dichiarato; per Simon il collo/accessorio in pelliccia vera rigenerata removibile è la risposta premium allo stesso desiderio, con argomento durata/riparabilità laboratorio. Fonte: https://www.zara.com/it/it/cappotto-misto-lana-revers-pelliccia-sintetica-rimovibile-p02971319.html?v1=610075920&v2=2419032
+- **Fendi:** cappotto visone bianco esposto €36.000 (proxy ancora lusso). Lettura: l'ancora alta rende la fascia Simon accessibile nel confronto mentale, da usare in contenuti educativi senza confronti diretti aggressivi. Fonte: https://www.fendi.com/on/demandware.store/Sites-EU1-Site/en_CZ/Product-ShowQuickView?pid=FNF07MAJ9TF0TBZ&masterPid=FNF07MAJ9T&showQuickView=true
+
+### 7. Cosa fare entro domani (solo delta pomeridiano)
+1. Postiz: automazioni commenti FB/IG da non attivare (motore INFO = OpenReply); se self-host, piano aggiornamenti sicurezza settimanale o cloud.
+2. Chatwoot: segnare v4.21.0 come versione minima se si installa; template WhatsApp solo per supporto post-vendita, coexistence quick setup.
+3. Scheda pezzo unico: aggiungere campi rate (provider da verificare), cutoff spedizione festivo dichiarato, alert taglia/materiale sul sito proprio.
+4. Trustpilot/Google: recensioni per servizio/categoria (rimessa a modello, laboratorio) oltre che azienda, invito neutro a tutti.
+5. GA4/Search Console: collegamento proprietà e transaction ID unico sito+WhatsApp da definire prima del lancio.
+Evitare: doppio motore commenti Postiz+OpenReply, Postiz self-hosted non aggiornato, Product Pin organici su pre-owned, import vendite offline senza transaction ID, inseguire prezzi outlet.
+Limiti: funzioni Pinterest AI in test USA/Canada da fonti secondarie; GA4 da sintesi secondarie delle note Google; prezzi competitor esposti oggi, non vendite; nessuna iscrizione/acquisto effettuato.
+
+---
+
+## Appendice serale — 18 dicembre 2026, circa 21:00 Europe/Rome
+
+Rotazione diversa dal pomeriggio (UE/pelliccia, policy vendita Meta/Google/TikTok, OpenReply/ChatbotX, Vestiaire, Max Mara). Solo delta utili; prezzi esposti = proxy, nessuna vendita/conversione competitor inventata. Regole Red invariate: ManyChat fuori, OpenReply locale non collegato a Meta, oggi stop DM Instagram (429), ripresa coda 19/12.
+
+### 1. UE 9/12/2026: niente divieto immediato, phase-out volontario allevamenti entro 2033
+**Fatto (Commissione europea):** in risposta a "Fur Free Europe" la Commissione chiede al settore di chiudere volontariamente gli allevamenti da pelliccia entro fine 2033, con supporto degli Stati membri; revisione nel 2033 e, se la chiusura sarà avvenuta, proposta di divieto di produzione, immissione sul mercato UE e import di pelliccia d'allevamento. Nessuna legge UE immediata: 23 Stati membri hanno già divieti nazionali parziali. Il visone americano è classificato specie aliena invasiva con effetto da agosto 2027.
+**Operativo per Simon:** non è un blocco oggi, ma è la direzione dichiarata: il valore strategico si sposta su rigenerato, rimessa a modello, riparazione, custodia e tracciabilità — esattamente il laboratorio. Ipotesi da preparare, non da annunciare come certezza: pelli nuove più scarse/care nel medio periodo (coerente con asta Saga di stamattina), quindi schede e contenuti devono distinguere sempre nuovo / rigenerato / rimesso a modello con origine dichiarata. Non usare la notizia come leva di paura ("comprate ora prima del divieto"): è scorretta e controproducente con haters.
+Fonti: https://food.ec.europa.eu/animals/animal-welfare/eci/eci-fur-free-europe_en · https://food.ec.europa.eu/document/download/9d7ca7a4-e972-4db0-912e-00c06807b83e_en?filename=aw_fur-free-europe_press-release.pdf
+
+### 2. Dove si può vendere davvero: Meta Shop no, TikTok Shop no, Google free listings sì (con specie pulite)
+- **TikTok Shop UE (policy aggiornata 11/12/2026, fatto):** "real animal fur" resta tra i prodotti non supportati in Italia/UE. Conferma la linea del 17/12: TikTok = organico/LIVE informativa, niente Shop per il core Simon, niente aggiramenti con nomi generici. Fonte: https://seller-it.tiktok.com/university/essay?knowledge_id=748151570286357
+- **Meta Commerce (fonti secondarie coerenti, da riverificare in Commerce Manager):** animali e prodotti animali sono tra i contenuti che possono essere pubblicizzati con restrizioni ma non venduti nei canali commerce Meta (Shop/tag prodotto); Marketplace esclude prodotti animali. Operativo: non costruire il lancio su Instagram Shop/tag per pellicce vere; catalogo Meta, se si farà dopo il chiarimento account ads, va testato con pochi pezzi e aspettativa di rifiuto sui fur — il checkout resta sito proprio + WhatsApp. Mai etichettare vera come "faux/eco" per passare la review: rischio account. Fonti: https://www.feedrobin.com/errors/meta-policy-violations · https://www.lifesciencesworld.com/can-you-sell-fur-on-facebook-marketplace/
+- **Google Merchant/free listings (fatto, policy ufficiale):** il divieto è su crudeltà e specie minacciate/estinte (avorio, pelle di tigre, ecc.), non un divieto generale sulla pelliccia comune. Operativo: free listings restano la via Google immediata (vedi mattino), a condizione di specie/origine dichiarate in scheda e nessuna specie protetta/CITES senza documenti. Fonte: https://support.google.com/merchants/answer/6149990?hl=en-GB
+
+### 3. OpenReply: bug aperto sul follow gate (17/12) — da testare prima del collegamento Meta
+**Fatto (issue GitHub aperta 17/12):** con follow gate + opening DM, se l'invio del prompt "seguici" viene rifiutato dal provider, l'errore finisce solo nei log: nessun retry, nessuna traccia in dashboard, la persona resta in silenzio. Riprodotto su provider Zernio, codice comune anche alla connessione Meta diretta.
+**Operativo:** quando si collega OpenReply (checklist già pronta), test obbligatorio con account di prova non-follower: commento INFO → tap → follow → link; e controllo log worker dopo il test. Finché il bug è aperto, in campagna non promettere "DM immediato garantito": la risposta pubblica breve resta la rete di sicurezza. Resta fail-open già noto e un solo motore per trigger.
+Fonte: https://github.com/diwennee/openreply/issues/152
+
+### 4. ChatbotX: v2.0.0 dicembre 2026, prezzi secondari incoerenti — niente acquisti senza verifica ufficiale
+**Proxy (fonti secondarie lette stasera):** repository attivo con v2.0.0 a dicembre 2026, comment-to-DM FB/IG/TikTok, follow-to-unlock, inbox omnicanale, MCP. I prezzi riportati dalle directory non coincidono tra loro (lifetime una tantum vs abbonamenti mensili): non sono una base per decidere.
+**Operativo:** nessuna novità che cambi l'architettura: OpenReply resta il motore INFO scelto, ChatbotX resta opzione futura solo se serviranno flussi multi-step/CRM chat; in quel caso verifica prezzi e limiti solo sul sito ufficiale, mai da directory. Evitare di attivare il suo comment-to-DM sullo stesso trigger.
+Fonti: https://opensourcealternative.dev/tools/chatbotx/ · https://appsumo.com/products/chatbotx-ai-chat-marketing/?utm_adset=--sanitized--&utm_placement=--sanitized--&media_type=--sanitized--
+
+### 5. Vestiaire Collective: il confronto fiducia che il sito Simon deve battere
+**Fatti/proxy (FAQ ufficiale + sintesi dic 2026):** controllo digitale di ogni annuncio; autenticazione fisica opzionale a pagamento ($15 USA) con passaggio in hub; reso 14 giorni solo da venditori professionali, da privati niente ripensamento (solo rivendita gratuita entro 72h); buyer fee tipica 5–28% sopra il prezzo esposto.
+**Operativo:** Simon come venditore professionale diretto può offrire ciò che il marketplace non dà: reso dichiarato in scheda, certificato laboratorio, video del pezzo esatto, prezzo finale senza buyer fee a sorpresa, WhatsApp umano. È l'argomento da scrivere in scheda e nei Reel: "compri dal laboratorio che lo ha fatto/rigenerato, non da un annuncio".
+Fonte: https://faq.vestiairecollective.com/hc/en-us?cat=4404653906833
+
+### 6. Top brand osservato: Max Mara faux-fur effect FW26
+**Proxy prezzi rivenditori:** cappotti "faux fur effect" in misto lana FW26 esposti circa $1.100–$2.300 scontati, Teddy/icona a fascia più alta; il resale dei capi con trim vero (volpe/visone/coniglio) gira a prezzi molto inferiori con misure cm dettagliate nelle inserzioni.
+**Lettura:** il grande brand italiano vende l'effetto pelliccia in tessuto a quattro cifre; Simon vende pelliccia vera rigenerata/laboratorio nella stessa fascia €700–€4.000. Contenuto educativo senza confronto aggressivo: differenza tra effetto tessuto e capo vero riparabile/rimodellabile nel tempo, con misure reali come fa il resale serio.
+Fonte: https://editorialist.com/p/max-mara-women-short-double-breasted-faux-fur-effect-coat-in-a-wool-blend/?sku=42222331&pla=true&utm_source=facebook&utm_medium=facebook&utm_campaign=pla-facebook
+
+### 7. Cosa fare domani 19/12 (solo delta serale)
+1. Coda DM ripresa (max 10/controllo, follower verificati, 1–2 frasi) + commenti pubblici; sabato mercato via Fauchè: QR WhatsApp/Canale in banco.
+2. Scheda pezzo unico: campi specie/origine/nuovo-vs-rigenerato obbligatori (serve per Google, UE e fiducia), prezzo finale senza fee nascoste, reso in scheda.
+3. Non pianificare Instagram Shop/tag prodotto per pellicce vere finché Commerce Manager non conferma il contrario su test reale; checkout = sito + WhatsApp.
+4. OpenReply: aggiungere alla checklist collegamento il test non-follower follow gate + lettura log (bug 17/12).
+5. Contenuto: Reel "effetto pelliccia vs pelliccia vera rigenerata riparabile" + uno sulla rimessa a modello come futuro del settore (senza toni da divieto imminente).
+Evitare: claim "prima che la vietino", etichette eco/faux su vero, acquisti ChatbotX da prezzi directory, promesse DM automatico garantito.
+Limiti: policy Meta da fonti secondarie (riverificare in Commerce Manager); prezzi Max Mara/Vestiaire proxy; nessuna iscrizione/acquisto effettuato.

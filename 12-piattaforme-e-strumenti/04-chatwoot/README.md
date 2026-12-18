@@ -28,3 +28,6 @@ Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[1
 
 ## Aggiornamento 2026-12-17 (pomeriggio)
 WhatsApp in Chatwoot: solo quick setup Meta (Cloud API) mantiene coexistence con app WhatsApp Business sul telefono; template approvati per fuori finestra 24h; campagne/chiamate su piani superiori. Scegliere la via prima del collegamento. Fonte: https://www.chatwoot.com/hc/user-guide/en/categories/whatsapp
+
+## Aggiornamento 2026-12-18 (pomeriggio)
+Dal report [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]] appendice pomeridiana: Chatwoot v4.21.0 (17/12/2026) aggiunge template WhatsApp approvati da automazioni, chat storefront installabile da editor temi Shopify, 45+ fix sicurezza. Versione minima se si installa; template solo supporto post-vendita, coexistence quick setup Meta. Fonte: https://forum.hhf.technology/t/chatwoot-chatwoot-releases/5335

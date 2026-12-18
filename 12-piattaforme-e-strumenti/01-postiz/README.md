@@ -27,3 +27,6 @@ Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[1
 
 ## Aggiornamento 2026-12-17 (pomeriggio)
 Dal report [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]] appendice pomeridiana: Postiz documenta per Instagram Trial Reel (`is_trial_reel`, graduazione `MANUAL`/`SS_PERFORMANCE`) e collaboratori (accettazione in app). Preferire graduazione manuale finché non c'è soglia Simon validata; verificare trigger INFO su Trial di prova. Fonte: https://postiz.com/claude-code/instagram
+
+## Aggiornamento 2026-12-18 (pomeriggio)
+Dal report [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]] appendice pomeridiana: Postiz v2.26.1 aggiunge automazioni commenti Facebook/Instagram e analytics MCP; release sicurezza fino a v2.30.0 (18/12). Per Simon: automazioni commenti Postiz spente (motore INFO = OpenReply, un solo motore per trigger); se self-host, aggiornamenti sicurezza quasi settimanali o cloud. Fonte: https://forum.hhf.technology/t/gitroomhq-postiz-app-releases/7301

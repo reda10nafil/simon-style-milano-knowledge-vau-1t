@@ -30,3 +30,6 @@ Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[1
 Report: [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]]
 - Regole ufficiali: niente incentivi, selezione soli contenti, pre-screening, richiesta 5 stelle, pressione a modificare/cancellare. Invito neutro a tutti gli eleggibili dopo consegna/ritiro; Chatwoot supporto separato, mai filtro recensioni.
 - Romagna Furs proxy: Trustpilot 4,6/5 snippet con acquisti WhatsApp assistiti. Google Business prima per locale, Trustpilot per e-commerce/internazionale.
+
+## Aggiornamento 2026-12-18 (pomeriggio)
+Dal report [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]] appendice pomeridiana: Trustpilot Product Review Pages, Location Reviews e AI Search Market Insights. Per Simon: recensioni per servizio/categoria (rimessa a modello, laboratorio) e sede, invito neutro a tutti; le recensioni alimentano anche le risposte AI. Fonte: https://corporate.trustpilot.com/press/news/september-2026-release

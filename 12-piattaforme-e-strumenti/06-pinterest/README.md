@@ -30,3 +30,6 @@ Dal report [[10-monitoraggio-quotidiano/2026-12-16-monitoraggio-competitor-cresc
 
 ## Aggiornamento 2026-12-17 (pomeriggio)
 Conferma da Merchant Guidelines ufficiali: pre-owned esclusi dai Product Pin organici (solo Shopping Ads), resale/consignment solo Ads, prezzo/stock aggiornati entro 7 giorni, policy resi chiara. Rigenerati = Pin editoriali; nuovi laboratorio = catalogo. Fonte: https://policy.pinterest.com/en/merchant-guidelines
+
+## Aggiornamento 2026-12-18 (pomeriggio)
+Dal report [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]] appendice pomeridiana: Pinterest Compare/Wishlist AI in test USA/Canada (fonti secondarie), catalogo con sync 24h e immagine 1000×1500. Regola invariata: nuovi laboratorio in catalogo con feed impeccabile, rigenerati/pre-owned solo Pin editoriali. Fonte: https://logicandlayers.com/pinterest-ai-shopping-tools/
