@@ -29,3 +29,6 @@ Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[1
 Report: [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita]]
 - YouTube Shopping store proprio: possibile con Partner Program espanso (500 iscritti + requisiti), prodotti revisionati Merchant Center, approvazione singolo capo non garantita. Affiliate YouTube: Italia non nell'elenco ufficiale consultato.
 - Strategia: Shorts SEO controlli qualità/prove taglia + video guide evergreen + LIVE Q&A; codice sorgente YT, giudizio 24h e 7–28 giorni.
+
+## Aggiornamento 2026-12-19 (pomeriggio)
+YouTube Shopping affiliate: Italia non in lista paesi idonei (26 paesi incl. ES/FR/USA/UAE/Saudita; IT solo Creator Partnerships), soglia YPP base 500 iscritti + ore/view, commissioni 60–120 giorni. Per Simon: YouTube = SEO/trust + CTA WhatsApp/sito, niente tag Shopping da canale IT; micro-creator affiliate eventuali basati ES/USA/UAE, commissione post-reso. Verificare in Studio > Guadagna. Dettaglio e fonti: [[10-monitoraggio-quotidiano/2026-12-19-monitoraggio-competitor-crescita]] appendice pomeridiana.

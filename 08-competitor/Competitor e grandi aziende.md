@@ -35,3 +35,9 @@ Report: [[10-monitoraggio-quotidiano/2026-12-17-monitoraggio-competitor-crescita
 - Spagna: De La Roca sconti barrati da evitare; Ramiro Guardiola tracciabilità Furmark da copiare.
 - Dennis Basso doppio livello couture/faux QVC; J. Mendel prezzi esposti + sold-out visibili; Giuliana Teso vuoto digitale italiano.
 - Trend: fur trim AW26/27, Gen Z vintage fur (RealReal ricerche +4.800% a/a via stampa), Corea fur corto +111%/+144% piattaforme, asta Saga visone +76%.
+
+## Aggiornamento 2026-12-19
+Report: [[10-monitoraggio-quotidiano/2026-12-19-monitoraggio-competitor-crescita]]
+- K3 Piel (ES): scheda misure A–F + video WhatsApp personalizzato, proxy €399–€775 seconda mano/riciclati. Casiani (GR/USA): servizi nominati, proxy €2.600–€12.200. Furchoise (SE): accessorio-ponte €211, cappotti volpe €2.027–€4.170 proxy.
+- Inmoda (IT): permuta/recensioni Google sì, sconti -70% no. LC Leather Club (TR): SEO guide materiale. Gorski (CA/USA): standard scheda retailer, evitare dipendenza department store.
+- Meccanismi: hook lista = reach non conversione; Rhode waitlist taglia/modello; SKIMS piramide micro-creator; Mejuri self-purchase; live rituale sì, checkout TikTok Shop no.

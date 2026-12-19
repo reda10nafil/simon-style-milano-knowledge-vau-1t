@@ -23,3 +23,8 @@ Postiz per programmazione; link UTM Threads; idee vincenti diventano Reel/Shorts
 - Verificare documentazione ufficiale, regole, prezzi e limiti al momento dell’attivazione.
 
 Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[12-piattaforme-e-strumenti/01-architettura-consigliata]] · [[00-home/Home]]
+
+## Aggiornamento 2026-12-19
+Report: [[10-monitoraggio-quotidiano/2026-12-19-monitoraggio-competitor-crescita]]
+- Dicembre 2026: comunità Threads ampliate (1/12), raccomandazioni spiegate da Meta (7/12); anche le risposte possono andare a non-follower (fonti secondarie, riverificare).
+- Test Simon: 1 post laboratorio originale + 5 risposte utili, topic specifico, niente cross-post automatico da Instagram, niente link vendita nel primo post. Metriche: reply, follow non-follower, visite profilo IG.

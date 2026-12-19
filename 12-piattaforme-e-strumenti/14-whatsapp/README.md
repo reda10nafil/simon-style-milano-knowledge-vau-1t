@@ -27,3 +27,6 @@ Collegamenti: [[12-piattaforme-e-strumenti/00-LEGGIMI-ordine-di-lettura]] · [[1
 
 ## Aggiornamento 2026-12-18
 - Canali WhatsApp: unidirezionali, notifiche off di default, insight per aggiornamento in beta dal 7/12/2026. Un Canale Simon 2–3 aggiornamenti/settimana, CTA chat separata; Chatwoot resta supporto umano. [[10-monitoraggio-quotidiano/2026-12-18-monitoraggio-competitor-crescita]]
+
+## Aggiornamento 2026-12-19 (pomeriggio)
+Strumenti ordini app WhatsApp Business in rimozione dal 15/11/2026; ordini accettati attivi gestibili solo fino al 28/12/2026. Catalogo/collezioni/carrello restano: conferma in chat, registro ordini fuori da WhatsApp (ERP/CRM). Azione: copiare ordini aperti prima del 28/12, template conferma unico, pezzi venduti nascosti dal catalogo. Dettaglio e fonti: [[10-monitoraggio-quotidiano/2026-12-19-monitoraggio-competitor-crescita]] appendice pomeridiana.
